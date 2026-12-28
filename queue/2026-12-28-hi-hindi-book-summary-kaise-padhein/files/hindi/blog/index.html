@@ -132,7 +132,7 @@ h3{font-size:20px;line-height:1.3;font-weight:700;margin-bottom:8px}
 .more{display:inline-flex;align-items:center;gap:8px;color:#82FF7F;font-weight:700;white-space:nowrap}
 [dir=rtl] .more svg{transform:scaleX(-1)}
 .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:26px 18px}
-.book img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:12px;background:#0a3345;box-shadow:0 14px 30px rgba(0,0,0,.4);transition:transform .2s}
+.book img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;background:#0a3345;box-shadow:0 14px 30px rgba(0,0,0,.4);transition:transform .2s}
 .book:hover img{transform:translateY(-4px)}
 .book b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;line-height:1.35;margin-top:12px}
 .book span{display:block;font-size:12.5px;color:#9db4c0;margin-top:3px;line-height:1.4}
@@ -216,7 +216,7 @@ body{font-size:16px}section{padding-block:52px}
 .badges img{height:46px}
 .stats{gap:22px}.stats b{font-size:24px}.stats span{font-size:12.5px}
 .hero-art{height:470px}.ph-a{width:220px;inset-inline-start:0}.ph-b{width:190px;top:60px}
-.grid{grid-template-columns:repeat(2,1fr)}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px}.book b{font-size:13px;margin-top:8px}.book span{font-size:11.5px}.book img{border-radius:9px}
 .why ul{grid-template-columns:1fr}
 .mq img{width:88px;height:132px}
 .faq summary{font-size:17px}
@@ -253,7 +253,7 @@ body{font-size:16px}section{padding-block:52px}
 .tcard{display:block;background:linear-gradient(180deg,#0a3345,#072a3a);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:24px;transition:.15s}
 .tcard:hover{border-color:rgba(130,255,127,.45);transform:translateY(-2px)}
 .tcard .cv{display:flex;gap:8px;margin-bottom:18px}
-.tcard .cv img{width:calc(25% - 6px);aspect-ratio:2/3;object-fit:cover;border-radius:7px}
+.tcard .cv img{width:calc(25% - 6px);height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:7px}
 .tcard b{font-size:21px;display:block;line-height:1.2}
 .tcard span{color:#8fa9b6;font-size:14.5px}
 .tcard p{color:#aec3ce;font-size:15px;margin-top:8px;line-height:1.5}
@@ -287,7 +287,7 @@ body{font-size:16px}section{padding-block:52px}
 <header class="nav"><div class="wrap">
 <a class="brand" href="/hindi/" aria-label="Zehn"><svg viewBox="0 0 400 400" width="34" height="34" aria-hidden="true"><rect width="400" height="400" rx="108" fill="#82FF7F"/><g transform="translate(60,60) scale(11.6)" fill="#03212E"><rect x="3" y="4" width="18" height="3.4" rx="1.7"/><rect x="3" y="10.3" width="18" height="3.4" rx="1.7" transform="rotate(-32 12 12)"/><rect x="3" y="16.6" width="18" height="3.4" rx="1.7"/></g></svg><span>Zehn</span></a>
 <nav aria-label="Main"><a href="/hindi/books/">किताबों के सारांश</a><a href="/hindi/#how">यह कैसे काम करता है</a><a href="/en/faq/">सवाल-जवाब</a><a href="/blog/">ब्लॉग</a></nav>
-<details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.9 3.9 5.9 3.9 9s-1.3 6.1-3.9 9c-2.6-2.900-3.9-5.9-3.9-9S9.400 5.900 12 3z"/></svg><span>हिन्दी</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l5 5 5-5"/></svg></summary><div><a href="/en/" lang="en" hreflang="en">English</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a href="/tj/" lang="tg" hreflang="tg">Тоҷикӣ</a><a href="/hindi/" lang="hi" hreflang="hi" aria-current="page">हिन्दी</a><a href="/urdu/" lang="ur" hreflang="ur">اردو</a></div></details>
+<details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.9 3.9 5.9 3.9 9s-1.3 6.1-3.9 9c-2.6-2.900-3.9-5.9-3.9-9S9.400 5.900 12 3z"/></svg><span>हिन्दी</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l5 5 5-5"/></svg></summary><div><a href="/en/" lang="en" hreflang="en">English</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a href="/hindi/" lang="hi" hreflang="hi" aria-current="page">हिन्दी</a><a href="/urdu/" lang="ur" hreflang="ur">اردو</a></div></details>
 <a class="btn" href="#get">ऐप डाउनलोड करें</a>
 </div></header>
 <main id="main">
@@ -295,23 +295,23 @@ body{font-size:16px}section{padding-block:52px}
 <div class="posts" style="display:grid;gap:16px;margin-top:20px">
 <!-- article-zehn:cards -->
                 <a href="/hindi/blog/hindi-book-summary-kaise-padhein/" class="post-card">
-                    <div class="post-meta"><span class="tag">गाइड</span><span>4 मिनट</span></div>
+                    <div class="post-meta"><span class="tag">गाइड</span><span>5 मिनट</span></div>
                     <h2>Hindi book summary: किताब का सार कैसे पढ़ें और याद कैसे रखें</h2>
-                    <p>हिंदी में किताब का सार कैसे पढ़ें और उसे याद कैसे रखें। 20 मिनट का आसान तरीका, कुछ व्यावहारिक किताबें और Ask AI से अध्याय समझने का आसान तरीका।</p>
+                    <p>Hindi book summary कैसे पढ़ें और याद कैसे रखें: 35 मिनट के सार को 7 दिन में बाँटने का तरीका, नोट्स का एक ढाँचा और Ask AI से पूछने लायक सवाल।</p>
                     <span class="post-read">पढ़ें →</span>
                 </a>
 </div></div></section>
 <section class="cta" id="get"><div class="wrap"><div class="panel">
-<div><h2>आज ही अपनी पहली किताब शुरू करें</h2><p>डाउनलोड मुफ़्त है। आपका पहला सारांश 15–20 मिनट लेगा।</p><div class="badges on-light"><a href="https://apps.apple.com/app/id6759160035" rel="noopener" aria-label="Zehn को App Store से डाउनलोड करें"><img src="/img/landing/badges/appstore_en.webp" alt="Zehn को App Store से डाउनलोड करें" width="163" height="52"></a><a href="https://play.google.com/store/apps/details?id=com.audiobook.zehn" rel="noopener" aria-label="Zehn को Google Play से पाएं"><img src="/img/landing/badges/googleplay_en.webp" alt="Zehn को Google Play से पाएं" width="185" height="52"></a></div></div>
+<div><h2>आज ही अपनी पहली किताब शुरू करें</h2><p>डाउनलोड मुफ़्त है। आपका पहला सारांश लगभग 35 मिनट लेगा।</p><div class="badges on-light"><a href="https://apps.apple.com/app/id6759160035" rel="noopener" aria-label="Zehn को App Store से डाउनलोड करें"><img src="/img/landing/badges/appstore_en.webp" alt="Zehn को App Store से डाउनलोड करें" width="163" height="52"></a><a href="https://play.google.com/store/apps/details?id=com.audiobook.zehn" rel="noopener" aria-label="Zehn को Google Play से पाएं"><img src="/img/landing/badges/googleplay_en.webp" alt="Zehn को Google Play से पाएं" width="185" height="52"></a></div></div>
 <img src="/img/landing/hi/book.webp" alt="Zehn" width="800" height="1688" loading="lazy" decoding="async">
 </div></div></section>
 </main>
 <footer><div class="wrap">
-<div class="about"><a class="brand" href="/hindi/"><svg viewBox="0 0 400 400" width="34" height="34" aria-hidden="true"><rect width="400" height="400" rx="108" fill="#82FF7F"/><g transform="translate(60,60) scale(11.6)" fill="#03212E"><rect x="3" y="4" width="18" height="3.4" rx="1.7"/><rect x="3" y="10.3" width="18" height="3.4" rx="1.7" transform="rotate(-32 12 12)"/><rect x="3" y="16.6" width="18" height="3.4" rx="1.7"/></g></svg><span>Zehn</span></a><p>15–20 मिनट में किताबों का सारांश, हर किताब पर AI चैट के साथ।</p><div class="social"><a href="https://x.com/thezehnapp" rel="noopener me">X</a><a href="https://instagram.com/thezehnapp" rel="noopener me">Instagram</a><a href="https://youtube.com/@thezehnapp" rel="noopener me">YouTube</a></div></div>
+<div class="about"><a class="brand" href="/hindi/"><svg viewBox="0 0 400 400" width="34" height="34" aria-hidden="true"><rect width="400" height="400" rx="108" fill="#82FF7F"/><g transform="translate(60,60) scale(11.6)" fill="#03212E"><rect x="3" y="4" width="18" height="3.4" rx="1.7"/><rect x="3" y="10.3" width="18" height="3.4" rx="1.7" transform="rotate(-32 12 12)"/><rect x="3" y="16.6" width="18" height="3.4" rx="1.7"/></g></svg><span>Zehn</span></a><p>हिंदी में किताबों का सारांश, हर किताब पर AI चैट के साथ।</p><div class="social"><a href="https://x.com/thezehnapp" rel="noopener me">X</a><a href="https://instagram.com/thezehnapp" rel="noopener me">Instagram</a><a href="https://youtube.com/@thezehnapp" rel="noopener me">YouTube</a></div></div>
 <div><h4>प्रोडक्ट</h4><a href="/hindi/books/">किताबों के सारांश</a><a href="/blog/">ब्लॉग</a><a href="/en/faq/">सवाल-जवाब</a><a href="/en/quiz/">बुक क्विज़</a><a href="/hindi/blinkist-alternative/">Blinkist Alternative</a><a href="/hindi/headway-alternative/">Headway Alternative</a></div>
 <div><h4>कंपनी</h4><a href="/en/about/">हमारे बारे में</a><a href="/hindi/facts/">Zehn एक नज़र में</a><a href="/hindi/ask-ai/">Ask AI</a><a href="/hindi/ai-chat/">AI चैट</a><a href="/en/support/">सहायता</a><a href="/affiliates/">एफिलिएट</a></div>
 <div><h4>कानूनी</h4><a href="/en/privacy/">प्राइवेसी</a><a href="/en/terms/">शर्तें</a><a href="/en/delete-account/">अकाउंट हटाएं</a></div>
-<div><h4>भाषाएं</h4><a href="/en/" lang="en" hreflang="en">English</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a href="/tj/" lang="tg" hreflang="tg">Тоҷикӣ</a><a href="/hindi/" lang="hi" hreflang="hi" aria-current="page">हिन्दी</a><a href="/urdu/" lang="ur" hreflang="ur">اردو</a></div>
+<div><h4>भाषाएं</h4><a href="/en/" lang="en" hreflang="en">English</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a href="/hindi/" lang="hi" hreflang="hi" aria-current="page">हिन्दी</a><a href="/urdu/" lang="ur" hreflang="ur">اردو</a></div>
 <p class="legal">© 2026 Zehn · <a href="https://safarigrp.com" rel="noopener">Safari Group द्वारा</a></p>
 </div></footer>
 </body>
